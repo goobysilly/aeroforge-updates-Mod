@@ -1,9 +1,9 @@
 # AEROFORGE — канал обновлений и веб-версия
 
-Отсюда установленные версии AEROFORGE (Windows, macOS, Android) скачивают обновления.
+Installed versions of AEROFORGE Modded (Windows, macOS, Android) download updates from here.
 
-- `latest.json` — номер последней версии и цифровая подпись
-- `index.html` — сама игра (её же можно открыть в браузере)
-- `manifest.json`, `sw.js`, `icon-*.png` — чтобы игру можно было установить на iPhone/Android с сайта (GitHub Pages)
+- `latest.json` — latest version number and digital signature
+- `index.html` — the game itself (it can be opened in a browser)
+- `manifest.json`, `sw.js`, `icon-*.png` — so that the game can be installed on an iPhone/Android from a website (GitHub Pages)
 
-Чтобы выпустить обновление — замените `index.html` и `latest.json` новыми (их готовит Claude).
+To release an update, replace `index.html` and `latest.json` with the new versions (prepared by goboysilly).
