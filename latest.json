@@ -1,12 +1,12 @@
 {
- "version": "0.10.2.2",
+ "version": "0.10.2.3",
  "minShell": 2,
  "file": "index.html",
- "size": 6133658,
- "sha256": "75559c79cab853e9a0da277f6e13564ad5fe65ec4d61b5f3fcfe719ad1880146",
- "sig": "0Kbs7nSCIs/2P0amS6uNSEznVhD2GKlcM7V8/mhgidztRktRit8xNokYj9WiR7dTU8erPdmgI248AEuOKGdECw==",
- "title": "Бета 0.10.2.2",
- "summary": "Хотфикс: экспериментальные машины, свободное крыло, корма по соплам, механизация в 3D, Мах 3+, защита сохранений, исправления",
+ "size": 6167095,
+ "sha256": "30a140ce2de52de4472ee81dd74052521d6eff0a13340bd5aef1d49857217678",
+ "sig": "Xx87iGpvTtdTRsRwcCmIcR9Ig5Ta6xZMeWZoEZ3GmRqX75xufZI36nUpBYz9RpgaROvThJJtiIg4DVGCP70NCA==",
+ "title": "Бета 0.10.2.3",
+ "summary": "Хотфикс: прототипы за счёт заказчика, только 3D, пауза производства, отсеки, конкурсы честнее, постеры на весь экран, исправления",
  "music": [
   {
    "file": "music_1.mp3",
