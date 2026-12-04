@@ -1,12 +1,12 @@
 {
- "version": "0.10.2.3",
+ "version": "0.10.3",
  "minShell": 2,
  "file": "index.html",
- "size": 6167095,
- "sha256": "30a140ce2de52de4472ee81dd74052521d6eff0a13340bd5aef1d49857217678",
- "sig": "Xx87iGpvTtdTRsRwcCmIcR9Ig5Ta6xZMeWZoEZ3GmRqX75xufZI36nUpBYz9RpgaROvThJJtiIg4DVGCP70NCA==",
- "title": "Бета 0.10.2.3",
- "summary": "Хотфикс: прототипы за счёт заказчика, только 3D, пауза производства, отсеки, конкурсы честнее, постеры на весь экран, исправления",
+ "size": 7895110,
+ "sha256": "a8bcae640d862be54c4b3ec002083341fa8b55c525bb6d7e36e1e363683df3eb",
+ "sig": "Nd5MOKVC5TMPOjw4h5QpbNmZm9ctwbIh/ajuPEOoJW3U0wNcc/GEdZJgjJcX627XoQ7eiI2ju2AD/Nn5by4yCw==",
+ "title": "Бета 0.10.3",
+ "summary": "Новый конструктор: самолёт на весь экран и пульт с приборами, 101 страна, старт 25 декабря 1991, тяжёлые перехватчики, португальский и индонезийский",
  "music": [
   {
    "file": "music_1.mp3",
