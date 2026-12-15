@@ -1,12 +1,12 @@
 {
- "version": "0.10.1.2",
+ "version": "0.10.4.1",
  "minShell": 2,
  "file": "index.html",
- "size": 5128712,
- "sha256": "5502a6374ccce1babd81133997e661200cb0eaccc20c18f4c7f613d60cd6827a",
- "sig": "nufwuTV4zsuJ29ljWC7q7OLcmUmTk57Spd3CuILxlTZKG+xbPCqdDDMghjyh1ufqJFsGdR+meOo7gll4rmNtAQ==",
- "title": "Version 0.10.1.2: production refinement fix",
- "summary": "Numbers no longer drop when moving to production.",
+ "size": 8939001,
+ "sha256": "7e925f102ea41b34f16e8c67f74712bf9af29a8e96cacc1bbb219d68da48caa2",
+ "sig": "W2RgBzoWSpuPCI+KI0LW+YIpqg6cEHk9eewpCJv7f8VA21DeM/d9LFdq9m3X4gyHFwjfsbGNiwySDuueehFxBw==",
+ "title": "Хотфикс 0.10.4.1",
+ "summary": "Окна исследований, поколения бомбардировщиков, грузовой отсек и мобильное производство",
  "music": [
   {
    "file": "music_1.mp3",
