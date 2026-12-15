@@ -48668,6 +48668,81 @@ window.hgXR6=function(){try{return window.hgOn()&&S.step==6}catch(e){return fals
   addEventListener('scroll',hide,true);
 })();
 </script>
+<!-- ===== DEBUG INSPECTOR ===== -->
+<div id="dbgBar" style="position:fixed;bottom:10px;right:10px;z-index:99999;">
+  <button id="dbgToggle" style="background:#ff4d3d;color:#000;border:0;border-radius:2px;padding:8px 14px;font:700 12px Jura,sans-serif;letter-spacing:.1em;cursor:pointer;">DEBUG</button>
+</div>
+<div id="dbgPanel" style="display:none;position:fixed;top:0;right:0;width:360px;max-height:100vh;overflow-y:auto;background:#0a0a0a;color:#fff;border-left:1px solid #3c3c3c;z-index:99998;font:12px/1.5 monospace;padding:12px;box-shadow:-8px 0 30px rgba(0,0,0,.7)"></div>
+<script>
+(function(){
+  var on=false, sel=null, hoverEl=null;
+  var hl=document.createElement('div');
+  hl.style.cssText='position:fixed;pointer-events:none;border:2px solid #ff4d3d;z-index:99997;display:none';
+  document.body.appendChild(hl);
+  var panel=document.getElementById('dbgPanel'), btn=document.getElementById('dbgToggle');
 
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+
+  function render(el){
+    sel=el; panel.style.display='block'; panel.innerHTML='';
+    var h='<b style="color:#ff4d3d">&lt;'+el.tagName.toLowerCase()+'&gt;</b><br>';
+    var r=el.getBoundingClientRect();
+    h+='size: '+Math.round(r.width)+'x'+Math.round(r.height)+' pos: '+Math.round(r.left)+','+Math.round(r.top)+'<br>';
+    h+='<div style="margin:6px 0"><b>ID:</b> '+(el.id||'-')+'<br><b>Classes:</b> '+esc(el.className)+'</div>';
+    // text
+    h+='Text: <input id="dbgTxt" style="width:100%;background:#1c1c1c;color:#fff;border:1px solid #3c3c3c" value="'+esc(el.textContent.trim().slice(0,120))+'">';
+    // styles
+    h+='<div style="margin:6px 0">Inline style:<br><textarea id="dbgSty" rows="3" style="width:100%;background:#1c1c1c;color:#fff;border:1px solid #3c3c3c">'+esc(el.getAttribute('style')||'')+'</textarea></div>';
+    // attributes
+    h+='<b>Attributes</b><br>';
+    [].forEach.call(el.attributes,function(a){ if(a.name!=='style')
+      h+='<div>'+a.name+': <input data-attr="'+esc(a.name)+'" style="width:70%;background:#1c1c1c;color:#fff;border:1px solid #3c3c3c" value="'+esc(a.value)+'"></div>'; });
+    h+='<input id="dbgNewAttr" placeholder="new attr name" style="width:45%;background:#1c1c1c;color:#fff;border:1px solid #3c3c3c"> <button id="dbgAddA" style="background:#3c3c3c;color:#fff;border:0;padding:3px 8px">add</button>';
+    // computed styles
+    var cs=getComputedStyle(el); h+='<div style="margin-top:8px"><b>Computed</b><br>color: '+cs.color+'<br>bg: '+cs.backgroundColor+'<br>font: '+cs.fontSize+' '+cs.fontFamily.split(',')[0]+'<br>display: '+cs.display+'</div>';
+    h+='<div style="margin-top:8px"><button id="dbgPar" style="background:#3c3c3c;color:#fff;border:0;padding:3px 8px">&uarr; parent</button> <button id="dbgDel" style="background:#ff4d3d;color:#000;border:0;padding:3px 8px">delete node</button></div>';
+    panel.innerHTML=h;
+
+    panel.querySelector('#dbgTxt').oninput=function(e){ el.textContent=e.target.value; };
+    panel.querySelector('#dbgSty').oninput=function(e){ el.setAttribute('style',e.target.value); };
+    panel.querySelectorAll('[data-attr]').forEach(function(inp){
+      inp.oninput=function(){ el.setAttribute(inp.dataset.attr,inp.value); };
+    });
+    panel.querySelector('#dbgAddA').onclick=function(){
+      var n=panel.querySelector('#dbgNewAttr').value.trim();
+      if(n){ el.setAttribute(n,''); render(el); }
+    };
+    panel.querySelector('#dbgPar').onclick=function(){ if(el.parentElement) render(el.parentElement); };
+    panel.querySelector('#dbgDel').onclick=function(){ el.remove(); panel.style.display='none'; };
+  }
+
+  document.addEventListener('mousemove',function(e){
+    if(!on) return;
+    hoverEl=e.target; var r=hoverEl.getBoundingClientRect();
+    hl.style.display='block';
+    hl.style.left=r.left+'px'; hl.style.top=r.top+'px';
+    hl.style.width=r.width+'px'; hl.style.height=r.height+'px';
+  },true);
+
+  document.addEventListener('click',function(e){
+    if(!on) return;
+    if(panel.contains(e.target)||e.target===btn) return;
+    e.preventDefault(); e.stopPropagation();
+    render(e.target);
+  },true);
+
+  function toggle(){
+    on=!on;
+    document.body.style.cursor=on?'crosshair':'';
+    hl.style.display='none';
+    btn.textContent=on?'EXIT DEBUG':'DEBUG';
+    btn.style.background=on?'#5fd08a':'#ff4d3d';
+    if(!on) panel.style.display='none';
+  }
+  btn.onclick=toggle;
+  document.addEventListener('keydown',function(e){ if(e.key==='F2') toggle(); });
+})();
+</script>
+<!-- ===== /DEBUG INSPECTOR ===== -->
 
 </body></html>
