@@ -1,61 +1,166 @@
 {
- "version": "0.10.4.1",
+ "version": "0.11.0",
  "minShell": 2,
  "file": "index.html",
- "size": 8939001,
- "sha256": "7e925f102ea41b34f16e8c67f74712bf9af29a8e96cacc1bbb219d68da48caa2",
- "sig": "W2RgBzoWSpuPCI+KI0LW+YIpqg6cEHk9eewpCJv7f8VA21DeM/d9LFdq9m3X4gyHFwjfsbGNiwySDuueehFxBw==",
- "title": "Хотфикс 0.10.4.1",
- "summary": "Окна исследований, поколения бомбардировщиков, грузовой отсек и мобильное производство",
+ "size": 9131500,
+ "sha256": "0792c0b273db5cd7b4613f24efdf1224de7eb41f6a29c61b24269ae1e6f32b83",
+ "sig": "sAFyGbUwwSQPo0su1/LenCzQHmjM4XUvF6lAXBaBeqP4QTxFSp/+/ZbwQEBUvnLS4fVLCVxCGo1b1zgf28FABg==",
+ "title": "AEROFORGE 0.11 · Конструктор самолётов",
+ "summary": "Планер подстраивается под выбранные детали. Новые самолёты, материалы, анимации и изменения исследований.",
+ "sfx": [
+  {
+   "file": "button_click.mp3",
+   "size": 1043,
+   "sha256": "e34429f415501bc31dbb9c7bdb01ca4611033dfcc04ca26c2a08d218ee93c06a"
+  },
+  {
+   "file": "click_discret_sliders_single.mp3",
+   "size": 1252,
+   "sha256": "f2ea50dd7e964a6b9c804f251093db169b1cd0bdf43eb545a7af364e152f186b"
+  },
+  {
+   "file": "detail_attach.mp3",
+   "size": 14973,
+   "sha256": "01c6cb860d02d054a0cf7721fb4db1665f38fc00f9e30039dd26ab30301de4a2"
+  },
+  {
+   "file": "first_flight_sfx.mp3",
+   "size": 78575,
+   "sha256": "4982ce03a34c21ea1c4c9d92b3cf39a46f6f0af3c5bbeece889aa650d21128af"
+  },
+  {
+   "file": "new_contract.mp3",
+   "size": 25285,
+   "sha256": "354788e031865fd773e83956f94e3e435bd4fb0f977e147330b6265963275043"
+  },
+  {
+   "file": "news_sfx.mp3",
+   "size": 50572,
+   "sha256": "d7c860509e7a173a9644b104dd387e6f6b50f182357a57b3a416cacab75ad934"
+  },
+  {
+   "file": "notification_basic_popup.mp3",
+   "size": 10464,
+   "sha256": "0018b23bf59ed348aa08e08ac4e693835fa517a7023aad2bb40e73549f0d3f6b"
+  },
+  {
+   "file": "payment_sound.mp3",
+   "size": 22986,
+   "sha256": "b872ab292e7602c35531efd782c72867112ec850adfcdd69405ced4698ab1c22"
+  },
+  {
+   "file": "plane_crash.mp3",
+   "size": 76903,
+   "sha256": "f0210149ba788337a7c673eb54371ed6d6783f4b230579dffccfaac2c2905fec"
+  },
+  {
+   "file": "radio_background_1.mp3",
+   "size": 462052,
+   "sha256": "256fd62e26f7c09454b41554def6fd2af27fe924e336b6a16e964282f13ad862"
+  },
+  {
+   "file": "radio_background_2.mp3",
+   "size": 224652,
+   "sha256": "c0bbc5a1943414c258ff824a36901026f9c7f8ccdf57b816621157476bedbafa"
+  },
+  {
+   "file": "radio_background_3.mp3",
+   "size": 1045359,
+   "sha256": "758a159f4430cd6b00c4cd32e6af9e8f3f4fe1597feaece82a0bb4dc80f79c43"
+  },
+  {
+   "file": "research_done.mp3",
+   "size": 4630,
+   "sha256": "5e60766fc8a174c06e905a2355d31368cbc00fa1685b079ed6907664d9fb3fd0"
+  },
+  {
+   "file": "settings_button_all.mp3",
+   "size": 10656,
+   "sha256": "c114c059757ad22ae78eff2492a3e9494601226d77c7d99c4d699fa61e706562"
+  },
+  {
+   "file": "success_sfx.mp3",
+   "size": 10030,
+   "sha256": "a6c69d7b81d9f56c6826f655c85366dda3ec9de918b6a2914dcacee00eab626e"
+  }
+ ],
  "music": [
   {
+   "file": "music_8.mp3",
+   "size": 7037432,
+   "sha256": "ac46a3ef439085270edf4eee73572e6b493f303ef59ca3133c44240519767c67",
+   "artist": "",
+   "title": "AEROFORGE Soundtrack"
+  },
+  {
    "file": "music_1.mp3",
-   "artist": "Virginia Liston",
-   "title": "Night Latch Key Blues",
+   "size": 4451892,
    "sha256": "b4bed974bc3678f2306d3a11d23c71c7a2a63461ee6c482b6cb59a21750a5d09",
-   "size": 4451892
+   "artist": "Virginia Liston",
+   "title": "Night Latch Key Blues"
   },
   {
    "file": "music_2.mp3",
-   "artist": "Coleman Hawkins",
-   "title": "Body and Soul",
+   "size": 4276349,
    "sha256": "853d598a10b02ba9f580f84d516b96bdfae4e84cb0a00b66b8e35148091a6f67",
-   "size": 4276349
+   "artist": "Coleman Hawkins",
+   "title": "Body and Soul"
   },
   {
    "file": "music_3.mp3",
-   "artist": "Louis Armstrong",
-   "title": "Ain't Misbehavin'",
+   "size": 4840594,
    "sha256": "ed36e922b8705c1ed1984b42e12de6e519f39c971195f46bd221740fd97d0db6",
-   "size": 4840594
+   "artist": "Louis Armstrong",
+   "title": "Ain't Misbehavin'"
   },
   {
    "file": "music_4.mp3",
-   "artist": "",
-   "title": "Kalinka",
+   "size": 3934667,
    "sha256": "585aef139f0895a823f355647ea65b63b50a58ee9fc5fd10bce80f494c8ab0ee",
-   "size": 3934667
+   "artist": "",
+   "title": "Kalinka"
   },
   {
    "file": "music_5.mp3",
-   "artist": "Gustav Holst",
-   "title": "Mars, the Bringer of War",
+   "size": 4592640,
    "sha256": "b1f0ff17e88b0caf0078302da4f9f4ff2fbd64b78d60f8cd50a172f5592f14b3",
-   "size": 4592640
+   "artist": "Gustav Holst",
+   "title": "Mars, the Bringer of War"
   },
   {
    "file": "music_6.mp3",
-   "artist": "HCABBC",
-   "title": "Vietnam",
+   "size": 6625280,
    "sha256": "220273240691350ed51905f59e4f5f6a338f40ecabf583b45c7f8cae69af1007",
-   "size": 6625280
+   "artist": "HCABBC",
+   "title": "Vietnam"
   },
   {
    "file": "music_7.mp3",
-   "artist": "Joint C",
-   "title": "War Trouble",
+   "size": 9126691,
    "sha256": "f43cea51a9737e740b472e47fad7da3d96edd260ce4196c4824b3e7d7d1b128c",
-   "size": 9126691
+   "artist": "Joint C",
+   "title": "War Trouble"
+  },
+  {
+   "file": "music_9.mp3",
+   "size": 3449554,
+   "sha256": "3249c57a1bc3463d1a06a137104752ec171f6dade5e848097c97b0ca1376ad26",
+   "artist": "",
+   "title": "Alte Kameraden"
+  },
+  {
+   "file": "music_10.mp3",
+   "size": 4899036,
+   "sha256": "ac947917cb4fbd75ab43506b0a870177c5e48865d84d1b7bd452e14755634394",
+   "artist": "Besomorph, Arcando & Neoni",
+   "title": "Army"
+  },
+  {
+   "file": "music_11.mp3",
+   "size": 3264607,
+   "sha256": "f13d95e8a7c84c556691b7271f7c0a715a70c27dbb11256636e30ed75dd96992",
+   "artist": "",
+   "title": "Pack Up Your Troubles in Your Old Kit-Bag"
   }
  ]
 }
